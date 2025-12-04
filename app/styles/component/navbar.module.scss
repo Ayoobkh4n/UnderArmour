@@ -1,0 +1,284 @@
+//mobile navbar
+// @media (max-width: 500px) {
+
+body {
+
+    padding: 0;
+    margin: 0;
+
+
+
+    .mobileHeader {
+        background-color: black;
+
+        .mobileBanner {
+            text-align: center;
+            padding: 6px;
+            border-bottom: 1px solid #333;
+            font-size: 12px;
+            color: white;
+        }
+
+        .mobileNav {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 15px 15px;
+
+            height: 40px;
+
+            svg {
+                color: white;
+            }
+
+            .leftside {
+
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+
+                .bars {
+
+                    background: none;
+
+                    border: none;
+                    margin: 0;
+
+                    font-size: 20px;
+                    height: 20px;
+
+                    padding: 0;
+
+                    cursor: pointer;
+
+                }
+
+                img {
+
+                    height: 20px;
+
+                }
+            }
+
+            .mobileIcons {
+
+                display: flex;
+
+                gap: 20px;
+
+                font-size: 20px;
+
+
+                svg {
+
+                    cursor: pointer;
+
+                }
+            }
+
+
+        }
+    }
+}
+
+.mobileDrawer {
+
+    display: flex;
+    flex-direction: column;
+
+    position: fixed;
+
+    top: 0;
+
+    left: -100%;
+
+    width: 100%;
+
+    height: 100vh;
+
+    background-color: white;
+
+    color: black;
+
+    transition: left 0.3s ease-in-out;
+    z-index: 1;
+
+    .drawerImage {
+
+        padding: 20px;
+        border-radius: 30px;
+
+    }
+
+
+
+    &.open {
+
+        left: 0;
+
+    }
+
+
+
+    .drawerHeader {
+
+        position: relative;
+
+        display: flex;
+
+        justify-content: flex-end;
+
+
+        img {
+            height: 24px;
+            height: 42px;
+            position: absolute;
+            right: 45%;
+            top: 0%;
+        }
+
+
+
+        .closeBtn {
+
+            background: none;
+
+            border: none;
+
+            font-size: 24px;
+
+            cursor: pointer;
+
+            color: black;
+
+            padding: 8px 16px;
+
+        }
+
+    }
+
+
+
+
+    .drawerNav {
+
+        ul {
+
+            list-style: none;
+
+            padding: 0;
+
+            margin: 0;
+
+
+
+            li {
+
+                padding: 15px 20px;
+                font-size: 16px;
+
+                font-weight: bold;
+
+                cursor: pointer;
+                background-color: white;
+
+                span {
+
+                    display: flex;
+
+                    align-items: center;
+
+                    gap: 10px;
+
+
+                }
+
+
+
+                img {
+
+                    height: 20px;
+
+                    width: auto;
+
+                }
+
+
+
+                &:hover {
+
+                    background-color: rgba(211, 211, 211, 0.3);
+
+                }
+
+            }
+
+        }
+
+
+
+
+
+
+    }
+
+    .drawerBottom {
+        margin-top: auto;
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        gap: 20px;
+        border-top: 1px solid rgba(211, 211, 211, 1);
+        background-color: rgba(211, 211, 211, 0.3);
+
+
+
+
+
+
+        .drawerLink {
+
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            padding: 10px;
+
+            font-size: 14px;
+
+            cursor: pointer;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: #555;
+
+            img {
+                height: 20px;
+                width: 40px;
+            }
+
+
+
+            &:hover {
+
+                color: black;
+
+            }
+
+        }
+
+    }
+}

@@ -1,0 +1,200 @@
+//desktopNavbar
+.wrapper {
+    color: #fff;
+    background-color: #000;
+    margin: auto;
+    padding: 1px;
+    font-size: 12px;
+}
+
+.accessibility {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+.desktopHeader {
+    display: block;
+}
+
+.headerBanner {
+    position: relative;
+    margin: 0 284px;
+    padding: 0 24px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.bannerMessage {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-weight: normal;
+
+    a {
+        text-decoration: underline;
+
+        &:hover {
+            text-decoration: none;
+        }
+    }
+
+}
+
+.headerUtility {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 32px;
+    font-family: 'Times New Roman', Times, serif;
+
+
+    a {
+        text-decoration: none;
+        color: white;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    button {
+        color: white;
+        display: flex;
+        align-items: center;
+        background: none;
+        border: none;
+        gap: 4px;
+        font-family: inherit;
+
+
+
+        span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        img {
+            height: 1em;
+            width: auto;
+            object-fit: contain;
+            display: inline-block;
+        }
+    }
+
+    .rewardsAccount {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .account button div {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+    }
+}
+
+
+.divider {
+    height: 1px;
+    background-color: white; // main line
+    border-bottom: 1px solid #e0e0e0; // fallback subtle line
+    margin: 0;
+    border: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.headerNavbar {
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    margin: 0 284px;
+    padding: 0 24px;
+    align-items: center;
+    font-size: 14px;
+    position: relative;
+
+    .logoWrapper {
+        width: 289px;
+
+        img {
+            position: static;
+            height: 24px;
+            width: 42px;
+        }
+    }
+
+    .navMenu {
+        display: flex;
+        cursor: pointer;
+
+        ul {
+            display: flex;
+            column-gap: 10px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                padding: 20px;
+                font-size: 1.0185rem;
+                white-space: nowrap;
+            }
+        }
+    }
+
+
+    .navUtility {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 24px;
+        box-sizing: border-box;
+        font-size: 1.0185rem;
+
+
+        .search {
+            position: relative;
+            box-sizing: border-box;
+
+
+
+
+            input {
+                background-color: black;
+                border: none;
+                border-bottom: 0.5px solid gray;
+                padding-right: 28px;
+                color: white;
+                width: 120px;
+
+                &:focus {
+                    outline: none;
+                    border-bottom: 1px solid white;
+                }
+            }
+
+            svg {
+                position: absolute;
+                right: 4px;
+                top: 2px;
+                cursor: pointer;
+                color: white;
+            }
+        }
+    }
+
+    svg {
+        cursor: pointer;
+    }
+}

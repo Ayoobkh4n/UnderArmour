@@ -1,0 +1,265 @@
+//mobile footer
+.footerWrapper {
+    margin: auto;
+    background-color: #f0f0f0;
+    padding: 21px 0;
+
+    .footerContainer {
+        padding: 0 16px;
+        padding-bottom: 80px;
+
+        .footerLogo {
+
+            img {
+                width: 129;
+                height: 16;
+            }
+
+
+        }
+
+        .footerRow {
+            .footerInfo {
+                .footerSignup {
+                    .emailSignUpTitle {
+                        margin-top: 16px;
+                        font-size: 16px;
+                    }
+
+                    .footerForm {
+                        margin-top: 20px;
+
+                        .signupContainer {
+                            display: flex;
+                            font-size: 16px;
+
+                            .footerrequired {
+                                height: 44px;
+                                width: 278px;
+                                margin-right: 24px;
+                                position: relative;
+
+                                input {
+                                    box-sizing: border-box;
+                                    background-color: #f0f0f0;
+                                    width: 100%;
+                                    height: 100%;
+                                    padding: 0 16px;
+                                    border: 1px solid #5f5f5f;
+                                    font-size: 16px;
+                                    border-radius: 4px;
+                                }
+
+                                label {
+                                    position: absolute;
+                                    top: 50%;
+                                    transform: translateY(-50%);
+                                    left: 16px;
+                                    font-size: 16px;
+                                    color: #5f5f5f;
+
+                                }
+                            }
+
+                            .signupButton {
+
+                                background-color: black;
+                                color: #f0f0f0;
+                                padding: 0 16px;
+                                border-radius: 25px;
+                                font-size: 16px;
+
+
+                            }
+
+                        }
+
+                        .signupdescription {
+                            font-size: 10px;
+
+                            a {
+                                color: inherit;
+                            }
+                        }
+                    }
+                }
+
+                .footerPayment {
+
+                    .footerPaymentRow {
+                        .footerPaymentItem {
+                            margin: 21px 0px;
+
+                            img {
+                                width: 40px;
+                                height: 40px;
+                            }
+
+                        }
+                    }
+
+                    .footerPaymentTitles {
+                        font-size: 12px;
+                        font-weight: 600;
+                        margin: 0;
+                    }
+
+                    .footerPaymentCard {
+                        margin-top: 4px;
+                        margin-bottom: 8px;
+                        display: flex;
+                        gap: 12px;
+
+                        img {
+                            width: 40px;
+                            height: 40px;
+                        }
+                    }
+
+                }
+
+            }
+
+            .footerNavigation {
+
+                .accordian {
+
+                    border-bottom: 1px solid black;
+                    padding: 16px 8px;
+
+                    .footerNavHeader {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+
+                        .left {
+                            display: flex;
+                            align-items: center;
+                            gap: 8px;
+
+                            img {
+                                width: 24px;
+                                height: 24px;
+                            }
+                        }
+
+                        svg {
+                            width: 24px;
+                            height: 24px;
+                            transition: transform 0.3s;
+                        }
+                    }
+
+
+
+
+                    ul {
+                        list-style: none;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 8px;
+                        font-size: 12px;
+
+                        a {
+                            color: #5f5f5f;
+                        }
+                    }
+                }
+
+                details[open] svg {
+                    transform: rotate(180deg);
+                }
+
+                >.footerRow>.footerCustomer .accordian {
+                    border-top: 1px solid black;
+                }
+
+            }
+
+            .footerSocial {
+
+                .accordian {
+                    border-bottom: 1px solid black;
+                    padding: 16px 8px;
+
+                    .footerNavHeader {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+
+                        .left {
+                            display: flex;
+                            align-items: center;
+                            gap: 8px;
+                        }
+
+                        svg {
+                            width: 24px;
+                            height: 24px;
+                            transition: transform 0.3s;
+                        }
+                    }
+
+                    ul {
+                        list-style: none;
+                        font-size: 12px;
+                        line-height: 1.6666666667;
+                        display: flex;
+                        flex-direction: column;
+
+                        li {
+                            display: flex;
+                            align-items: center;
+                            gap: 12px;
+
+                            &:not(:first-child) {
+                                margin-top: 25px;
+                            }
+
+                            svg {
+                                width: 16px;
+                                height: 16px;
+                            }
+
+
+
+                            a {
+                                color: #5f5f5f;
+                                text-decoration-color: black;
+
+                            }
+                        }
+                    }
+                }
+
+                details[open] svg {
+                    transform: rotate(180deg);
+                }
+
+
+            }
+        }
+
+        .footerCopy {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2px;
+            font-size: 12px;
+            color: #5f5f5f;
+            margin-top: 16px;
+
+            a {
+                color: #5f5f5f;
+                text-decoration: underline;
+                text-decoration-color: black;
+            }
+
+            p {
+                margin: 0;
+                padding: 0;
+            }
+
+        }
+
+    }
+}
