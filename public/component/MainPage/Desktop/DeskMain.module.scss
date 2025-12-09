@@ -1,4 +1,37 @@
-//mobile main page
+//desktop main page
+
+.headerPromoBanner {
+    background-color: black;
+    color: white;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+    .seeDetails {
+        // margin-left: 4px;
+        text-decoration: underline;
+        color: gray;
+
+        &:hover {
+            color: white;
+        }
+
+    }
+}
+
+.divider {
+    height: 1px;
+    background-color: white; // main line
+    border-bottom: 1px solid #e0e0e0; // fallback subtle line
+    margin: 0;
+    border: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
 .hero {
     width: 100%;
 
@@ -8,28 +41,26 @@
         .heroVideo {
             width: 100%;
             height: auto;
-            aspect-ratio: 3 / 1; // desktop default
             object-fit: cover;
             display: block;
 
-            @media (max-width: 767px) {
-                aspect-ratio: 1 / 1; // mobile
-            }
         }
 
     }
 }
+
 
 .callout {
     text-align: center;
     display: flex;
     flex-direction: column;
     margin: 0;
-    padding: 24px 16px;
+    padding: 40px 56px;
 
     p {
+        font-size: 16px;
         margin: 0%;
-        margin-bottom: 8px;
+        margin-bottom: 16px;
     }
 
     .calloutMainHeader {
@@ -37,7 +68,7 @@
         margin-bottom: 8px;
 
         p {
-            font-size: x-large;
+            font-size: 64px;
             font-weight: 900;
 
         }
@@ -46,12 +77,11 @@
     .calloutSubHeader {
         margin-bottom: 24px;
         line-height: 24px;
-
+        font-size: 14px;
     }
 
     .callToAction {
         display: flex;
-        flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: 20px;
@@ -76,4 +106,22 @@
             }
         }
     }
+}
+
+@media (max-width:1024px) {
+    .headerPromoBanner {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        display: none;
+    }
+
+    .callout {
+        display: none;
+    }
+
+
 }

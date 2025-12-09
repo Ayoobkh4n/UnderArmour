@@ -1,0 +1,217 @@
+{
+    "navbar": {
+        "images": {
+            "navbar-us-flag": "https://img.icons8.com/?size=100&id=15532&format=png&color=000000",
+            "navbar-Logo-White": "https://www.pngmart.com/files/22/Under-Armour-Logo-PNG-Clipart.png",
+            "navbar-Logo-Black": "https://cdn.iconscout.com/icon/free/png-512/free-under-armour-logo-icon-svg-download-png-2854293.png?f=webp&w=512",
+            "mobile-Navbar-DrawerImage": "https://underarmour.scene7.com/is/image/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_3_1_1"
+        },
+        "navMenu": [
+            "Black Friday",
+            "New & Featured",
+            "Men",
+            "Women",
+            "Kids",
+            "Shoes",
+            "Curry",
+            "Outlet"
+        ],
+        "mobileExtras": {
+            "regionLabel": "Region: US",
+            "regionFlag": "navbar-us-flag"
+        },
+        "drawerLinks": [
+            {
+                "label": "Log In",
+                "icon": "FaUser"
+            },
+            {
+                "label": "Join UA Rewards",
+                "image": "navbar-Logo-Black"
+            },
+            {
+                "label": "Saved",
+                "icon": "FaHeart"
+            },
+            {
+                "label": "Help",
+                "icon": "FaInfo"
+            }
+        ]
+    },
+    "mainPage": {
+        "hero": {
+            "heroRedirect": "https://www.underarmour.com/en-us/c/cyber-monday-collection/",
+            "heroPoster": "https://underarmour.scene7.com/is/image/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_3_1_1_Video?scl=1",
+            "mobileHeroPoster": "https://underarmour.scene7.com/is/image/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_1_1_1_Video?scl=1",
+            "heroVideo": "https://underarmour.scene7.com/is/content/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_3_1_1_Video",
+            "mobileHeroVideo": "https://underarmour.scene7.com/is/content/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_1_1_1_Video"
+        },
+        "callout": [
+            {
+                "label": "Shop 30-40% Off",
+                "redirect": "https://www.underarmour.com/en-us/c/cyber-monday-collection/"
+            },
+            {
+                "label": "Shop 50% Off Outlet",
+                "redirect": "https://www.underarmour.com/en-us/c/outlet/"
+            }
+        ]
+    },
+    "footer": {
+        "images": {
+            "footerLogo": "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw7789fe42/images/footer/underarmour.svg",
+            "footerPayment": "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dwab247448/images/footer/shop.png",
+            "footerAbout": "navbar-Logo-Black"
+        },
+        "links": {
+            "footerPayment": "https://www.underarmour.com/en-us/t/shop-app.html",
+            "footerChat": "https://help.underarmour.com/s/?openchat"
+        },
+        "payment": [
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw5dde1082/images/footer-payment/mastercard.svg",
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw88ca8ccb/images/footer-payment/discover.svg",
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw68513e7f/images/footer-payment/visa.svg",
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw5a9c9c7c/images/footer-payment/amex.svg",
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw589a67a5/images/footer-payment/apple-pay.svg",
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw66f41406/images/footer-payment/pay-pal.svg",
+            "https://www.underarmour.com/on/demandware.static/-/Library-Sites-NASharedLibrary/default/dw60d84e89/images/footer-payment/klarna.svg"
+        ],
+        "list": [
+            {
+                "link": "https://help.underarmour.com/s/?openchat",
+                "text": "Live Chat Now"
+            },
+            {
+                "link": "https://help.underarmour.com/s/",
+                "text": "Help Center"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/size-guide/",
+                "text": "Size Guide"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/t/shipping/",
+                "text": "Shipping & Delivery"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/returnlabel/",
+                "text": "Returns & Exchanges"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/store-locator/",
+                "text": "Store Locator"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/track-order/",
+                "text": "Order Tracking"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/gift-card-landing/",
+                "text": "Gift Cards"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/t/sitemap.html",
+                "text": "Sitemap"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/t/unidays.html",
+                "text": "Student Discount"
+            }
+        ],
+        "aboutList": [
+            {
+                "link": "https://www.underarmour.com/en-us/t/ua-affiliate-programs.html",
+                "text": "Affiliates"
+            },
+            {
+                "link": "https://about.underarmour.com",
+                "text": "About Us/Our Story"
+            },
+            {
+                "link": "/en-us/t/rewards.html",
+                "text": "UA Rewards"
+            },
+            {
+                "link": "https://careers.underarmour.com",
+                "text": "Careers"
+            },
+            {
+                "link": "https://about.underarmour.com/community",
+                "text": "UA Community"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/t/access-to-sport/",
+                "text": "UA Access To Sports"
+            },
+            {
+                "link": "https://about.underarmour.com/investor-relations/resources",
+                "text": "Investor Relations"
+            },
+            {
+                "link": "https://productsafety.underarmour.com",
+                "text": "Product Recalls"
+            },
+            {
+                "link": "https://www.underarmour.com/en-us/t/corporate-sales.html",
+                "text": "Corporate Sales"
+            },
+            {
+                "link": "https://about.underarmour.com/news",
+                "text": "UA Newsroom"
+            },
+            {
+                "link": "https://account.underarmour.com/en-us/data-management",
+                "text": "Do Not Sell or Share My Personal Information"
+            },
+            {
+                "link": "https://underarmourprd.service-now.com/innovationideahouse",
+                "text": "Innovation Idea House"
+            }
+        ],
+        "social": [
+            {
+                "link": "https://www.instagram.com/underarmour/",
+                "text": "Instagram",
+                "icon": "FaInstagram"
+            },
+            {
+                "link": "https://www.facebook.com/UnderArmour/",
+                "text": "Facebook",
+                "icon": "FaFacebook"
+            },
+            {
+                "link": "https://x.com/UnderArmour",
+                "text": "X",
+                "icon": "FaTwitter"
+            },
+            {
+                "link": "https://www.youtube.com/user/underarmour",
+                "text": "Youtube",
+                "icon": "FaYoutube"
+            }
+        ],
+        "copyright": {
+            "main": "© 2025 Under Armour®, Inc.",
+            "footerLinks": [
+                {
+                    "link": "https://privacy.underarmour.com/s/topic/0TO4V00000110aRWAQ/privacy-policy?language=en_US",
+                    "text": "Privacy Policy"
+                },
+                {
+                    "link": "https://privacy.underarmour.com/s/topic/0TO4V00000110jEWAQ/terms-and-conditions-of-use?language=en_US",
+                    "text": "Terms & Conditions"
+                },
+                {
+                    "link": "https://help.underarmour.com/s/article/UA-Rewards-Terms-and-Conditions",
+                    "text": "UA Rewards Terms"
+                },
+                {
+                    "link": "https://privacy.underarmour.com/s/article/Residents-of-the-United-States?language=en_US",
+                    "text": "US and California Privacy Policy"
+                }
+            ],
+            "version": "v2.88.3"
+        }
+    }
+}

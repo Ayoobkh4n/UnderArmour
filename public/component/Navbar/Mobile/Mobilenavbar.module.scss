@@ -282,3 +282,18 @@ body {
 
     }
 }
+
+@media (min-width:768px) {
+    .mobileDrawer {
+        width: 420px;
+    }
+}
+
+/* Hide mobile navbar on desktop */
+@media (min-width: 1023px) {
+
+    .mobileHeader,
+    .mobileDrawer {
+        display: none !important;
+    }
+}

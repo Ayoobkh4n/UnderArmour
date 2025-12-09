@@ -1,10 +1,9 @@
-import styles from '@/app/styles/component/Payment.module.scss'
+import styles from './Payment.module.scss'
 
 const PaymentItem = ({ payment }) => {
     return (
         <li className={styles.footerImages}>
             <img src={payment} />
-
         </li>
     )
 }

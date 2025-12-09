@@ -1,10 +1,14 @@
-import styles from '@/app/styles/main.module.scss'
+import { getMainPageData } from '@/service/retrieveMainPageData';
+import styles from './MobileMain.module.scss'
 const MobilePage = () => {
+    const { heroRedirect, mobileHeroPoster, mobileHeroVideo, callout } = getMainPageData();
+    console.log(mobileHeroPoster, mobileHeroVideo)
+
     return (
         <section>
             {/* hero */}
-            <div className={styles.hero}>
-                <a href="https://www.underarmour.com/en-us/c/cyber-monday-collection/">
+            <div className={styles.mobilehero}>
+                <a href={heroRedirect}>
                     <video
                         className={styles.heroVideo}
                         autoPlay
@@ -12,14 +16,14 @@ const MobilePage = () => {
                         muted
                         playsInline
                         preload="auto"
-                        poster="https://underarmour.scene7.com/is/image/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_1_1_1_Video?scl=1"
+                        poster={mobileHeroPoster}
                     >
-                        <source src="https://underarmour.scene7.com/is/content/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_1_1_1_Video" type="video/mp4" />
+                        <source src={mobileHeroVideo} type="video/mp4" />
                     </video>
                 </a>
             </div>
             {/* callout */}
-            <div className={styles.callout}>
+            <div className={styles.mobilecallout}>
                 <div><p>CYBER MONDAY</p></div>
                 <div className={styles.calloutMainHeader}>
                     <div>
@@ -32,16 +36,13 @@ const MobilePage = () => {
                     </div>
                 </div>
                 <div className={styles.callToAction}>
-                    <div className={styles.actionListItem}>
-                        <a href="https://www.underarmour.com/en-us/c/cyber-monday-collection/">
-                            <span>Shop 30-40% Off</span>
-                        </a>
-                    </div>
-                    <div className={styles.actionListItem}>
-                        <a>
-                            <span>Shop 50% Off Outlet</span>
-                        </a>
-                    </div>
+                    {callout.map((item, i) => (
+                        <div key={i} className={styles.actionListItem}>
+                            <a href={item.redirect}>
+                                <span>{item.label}</span>
+                            </a>
+                        </div>
+                    ))}
                 </div>
             </div>
         </section >

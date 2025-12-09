@@ -1,38 +1,5 @@
-//desktop main page
-
-.headerPromoBanner {
-    background-color: black;
-    color: white;
-    height: 40px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 4px;
-
-    .seeDetails {
-        // margin-left: 4px;
-        text-decoration: underline;
-        color: gray;
-
-        &:hover {
-            color: white;
-        }
-
-    }
-}
-
-.divider {
-    height: 1px;
-    background-color: white; // main line
-    border-bottom: 1px solid #e0e0e0; // fallback subtle line
-    margin: 0;
-    border: 0;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-
-.hero {
+//mobile main page
+.mobilehero {
     width: 100%;
 
     a {
@@ -41,26 +8,28 @@
         .heroVideo {
             width: 100%;
             height: auto;
+            aspect-ratio: 3 / 1; // desktop default
             object-fit: cover;
             display: block;
 
+            @media (max-width: 767px) {
+                aspect-ratio: 1 / 1; // mobile
+            }
         }
 
     }
 }
 
-
-.callout {
+.mobilecallout {
     text-align: center;
     display: flex;
     flex-direction: column;
     margin: 0;
-    padding: 40px 56px;
+    padding: 24px 16px;
 
     p {
-        font-size: 16px;
         margin: 0%;
-        margin-bottom: 16px;
+        margin-bottom: 8px;
     }
 
     .calloutMainHeader {
@@ -68,7 +37,7 @@
         margin-bottom: 8px;
 
         p {
-            font-size: 64px;
+            font-size: x-large;
             font-weight: 900;
 
         }
@@ -77,11 +46,12 @@
     .calloutSubHeader {
         margin-bottom: 24px;
         line-height: 24px;
-        font-size: 14px;
+
     }
 
     .callToAction {
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: 20px;
@@ -105,5 +75,13 @@
 
             }
         }
+    }
+}
+
+@media (min-width: 768px) {
+
+    .mobilehero,
+    .mobilecallout {
+        display: none !important;
     }
 }

@@ -1,9 +1,11 @@
 "use client";
-import styles from '@/app/styles/component/navbar.module.scss'
+import { getMobileNav } from '@/service/retrieveNavbarData';
+import styles from './Mobilenavbar.module.scss'
 import { useState } from 'react';
 import { FaAngleDown, FaUser, FaSearch, FaHeart, FaShoppingBag, FaBars, FaTimes, FaInfo } from 'react-icons/fa';
-import Image from 'next/image';
-const Navbar = () => {
+const MobileNavbar = () => {
+
+    const { images, navMenu, mobileExtras, drawerLinks } = getMobileNav();;
 
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -11,6 +13,8 @@ const Navbar = () => {
         setIsMenuOpen(!isMenuOpen);
         console.log("open")
     };
+
+    const ICONS = { FaUser, FaHeart, FaInfo };
 
     return (
         <>
@@ -24,7 +28,7 @@ const Navbar = () => {
                         <button className={styles.bars} onClick={toggleMenu}>
                             <FaBars />
                         </button>
-                        <img src='https://www.pngmart.com/files/22/Under-Armour-Logo-PNG-Clipart.png' />
+                        <img alt='logo' src={images["navbar-Logo-White"]} />
                     </div>
 
                     <FaSearch />
@@ -40,40 +44,42 @@ const Navbar = () => {
 
             <div className={`${styles.mobileDrawer} ${isMenuOpen ? styles.open : ''}`}>
                 <div className={styles.drawerHeader}>
-                    <img src='https://cdn.iconscout.com/icon/free/png-512/free-under-armour-logo-icon-svg-download-png-2854293.png?f=webp&w=512' />
+                    <img src={images["navbar-Logo-Black"]} />
                     <button className={styles.closeBtn} onClick={toggleMenu}>
                         <FaTimes />
                     </button>
                 </div>
-                <img className={styles.drawerImage} src='https://underarmour.scene7.com/is/image/Underarmour/FW25_Q4_Promo_COG_CyberMondayCont_Hero_3_1_1' />
+                <img className={styles.drawerImage} src={images["mobile-Navbar-DrawerImage"]} />
                 <nav className={styles.drawerNav}>
                     <ul>
-                        <li>Black Friday</li>
-                        <li>New & Featured</li>
-                        <li>Men</li>
-                        <li>Women</li>
-                        <li>Kids</li>
-                        <li>Shoes</li>
-                        <li>Curry</li>
-                        <li>Outlet</li>
-                        <li> <span>
-                            <img src='https://img.icons8.com/?size=100&id=15532&format=png&color=000000' />
-                            Region: US
-                        </span>
+                        {navMenu.map((item) => (
+                            <li key={item}>{item}</li>
+                        ))}
+                        <li>
+                            <span>
+                                <img src={images[mobileExtras.regionFlag]} />
+                                {mobileExtras.regionLabel}
+                            </span>
                         </li>
                     </ul>
                 </nav>
 
                 <div className={styles.drawerBottom}>
-                    <div className={styles.drawerLink} ><FaUser /> Log In</div>
-                    <div className={styles.drawerLink}><img src='https://www.pngmart.com/files/22/Under-Armour-Logo-PNG-Isolated-HD.png' />
-                        Join UA Rewards</div>
-                    <div className={styles.drawerLink}><FaHeart />Saved</div>
-                    <div className={styles.drawerLink}><FaInfo />Help</div>
+                    {drawerLinks.map((item, i) => {
+                        const Icon = ICONS[item.icon];
+
+                        return (
+                            <div key={i} className={styles.drawerLink}>
+                                {Icon && <Icon />}
+                                {item.image && <img src={images[item.image]} />}
+                                {item.label}
+                            </div>
+                        );
+                    })}
                 </div>
             </div>
         </>
     )
 }
 
-export default Navbar;
+export default MobileNavbar;

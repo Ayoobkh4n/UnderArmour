@@ -7,7 +7,9 @@
 
     .footerContainer {
         padding: 0 16px;
-        margin: 0 308px;
+        // margin: 0 308px;
+        margin: 0 auto;
+
 
         .footerLogo {
             margin-left: 120px;
@@ -330,5 +332,44 @@
             }
 
         }
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .footerContainer {
+        max-width: 1440px;
+    }
+}
+
+@media (max-width:1439px) {
+
+    .footerWrapper {
+        .footerContainer {
+            margin: 0 auto;
+            padding: 0 16px;
+
+            .footerLogo {
+                margin-left: 0;
+            }
+
+            .footerRow {
+                .footerRowWrapper {
+                    padding: 0;
+
+                    .footerInfo {
+                        width: 200px;
+                    }
+                }
+            }
+
+        }
+    }
+
+
+}
+
+@media (max-width:1024px) {
+    .footerWrapper {
+        display: none;
     }
 }

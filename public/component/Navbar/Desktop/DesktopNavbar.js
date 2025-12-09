@@ -1,12 +1,16 @@
-import styles from '@/app/styles/component/DesktopNavbar.module.scss'
-import Image from 'next/image';
+import styles from './DesktopNavbar.module.scss'
 import Link from 'next/link';
 import { FaAngleDown, FaHeart, FaSearch, FaShoppingBag, FaUser } from 'react-icons/fa';
+import MobileNavbar from '../Mobile/MobileNavbar';
+import { getDesktopNav } from '@/service/retrieveNavbarData';
+
 const Desktopnavbar = () => {
+    const { images, navMenu } = getDesktopNav();
+
     return (
         <header className={styles.wrapper}>
 
-            {/* <MobileNavbar /> */}
+            <MobileNavbar />
 
             {/* Desktop */}
             <div className={styles.desktopHeader}>
@@ -26,7 +30,7 @@ const Desktopnavbar = () => {
                         <div className={styles.dropMenu}>
                             <button>
                                 <span>
-                                    <img src='https://img.icons8.com/?size=100&id=15532&format=png&color=000000' />
+                                    <img src={images["navbar-us-flag"]} />
                                     US
                                 </span>
                                 <FaAngleDown />
@@ -56,19 +60,14 @@ const Desktopnavbar = () => {
 
                 <div className={styles.headerNavbar}>
                     <div className={styles.logoWrapper}>
-                        <a title="Unknown  (Vector graphics logo by Kalel2007), Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Under_armour_logo.svg"><img alt="Under armour logo" src="https://www.pngmart.com/files/22/Under-Armour-Logo-PNG-Clipart.png" /></a>
+                        <a title="Logo" ><img alt="Under armour logo" src={images["navbar-Logo-White"]} /></a>
                     </div>
 
                     <div className={styles.navMenu}>
                         <ul>
-                            <li>Black Friday</li>
-                            <li>New & Featured</li>
-                            <li>Men</li>
-                            <li>Women</li>
-                            <li>Kids</li>
-                            <li>Shoes</li>
-                            <li>Curry</li>
-                            <li>Outlet</li>
+                            {navMenu.map((item) => (
+                                <li key={item}>{item}</li>
+                            ))}
                         </ul>
                     </div>
 
